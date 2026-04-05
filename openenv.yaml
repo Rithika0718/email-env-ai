@@ -1,0 +1,5 @@
+name: email_env
+version: 0.1.0
+
+environment:
+  entry_point: server.email_env_environment:EmailEnvironment

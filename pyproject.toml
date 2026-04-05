@@ -1,0 +1,11 @@
+[project]
+name = "email_env"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
